@@ -1,0 +1,14 @@
+variable,description,role
+province,Province-level administrative unit,identifier
+year,Observation year,year
+gdp_per_capita,Gross domestic product per capita,environment
+urbanization_rate,Share of the urban population,environment
+temperature,Annual mean temperature,environment
+precipitation,Annual precipitation,environment
+high_standard_farmland,Cumulative high-standard farmland area,environment
+effective_irrigated_area,Effective irrigated area,environment
+mechanically_cultivated_area,Mechanically cultivated area,environment
+soil_erosion_control_area,Soil erosion control area,environment
+agricultural_water_use,Agricultural water use,response
+chemical_fertilizer_use,Chemical fertilizer use,response
+grain_production,Grain production,response
